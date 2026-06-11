@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Cálculo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+</head>
+
+<body>
+    <header>
+        <h1>CÁLCULO</h1>
+    </header>
+
+    <main>
+        <!-- Seção de Tópicos -->
+      <section class="layout-topo">
+
+    <!-- CARD DE TÓPICOS -->
+    <section class="topicos" id="containerTopicos">
+        <h2 id="tituloTopicos">Tópicos</h2>
+        <ul id="listaTopicos">
+            <li><a href="#calculo">O que é cálculo ?</a></li>
+            <li><a href="#pre-calculo">Pré-Cálculo</a></li>
+            <li><a href="#limites">Limites</a></li>
+            <li><a href="#derivadas">Derivadas</a></li>
+            <li><a href="#integrais">Integrais</a></li>
+            <li><a href="#aplicacoes">Áreas de Aplicação</a></li>
+            <li><a href="#mais-conteudo">Mais Conteúdo</a></li>
+        </ul>
+    </section>
+
+    <!-- BOAS-VINDAS -->
+    <section class="boas-vindas">
+        <h2>Seja bem-vindo 👋</h2>
+        <p>
+            Este blog foi criado para ajudar no estudo de Cálculo.
+        </p>
+        <p>
+            Utilize o menu de tópicos ao lado para navegar pelos conteúdos
+            e aprofundar seus conhecimentos de forma organizada.
+        </p>
+    </section>
+
+</section>
+
+        <!-- Conteúdo -->
+        <section class="conteudo" id="calculo">
+
+            <!-- O que é Cálculo -->
+            <section class="descricao">
+                <h1>O QUE É CÁLCULO ?</h1>
+                <p>
+                    Cálculo é um ramo da matemática que estuda as mudanças e as variações de quantidades, 
+                    permitindo analisar fenômenos que envolvem movimento, crescimento ou taxas de variação. 
+                    Seu conceito central envolve duas ideias fundamentais: derivadas e integrais. 
+                    A derivada mede a taxa de variação de uma função em relação a uma variável, ou seja, como algo muda instantaneamente. 
+                    A integral, por outro lado, calcula a acumulação de quantidades, como áreas sob curvas ou volumes, permitindo somar infinitesimais de forma precisa. 
+                    Os fundamentos do cálculo estão apoiados em conceitos de limite, continuidade, função e infinitesimais. 
+                    O limite é a ideia de aproximar valores cada vez mais próximos de um ponto, sendo crucial para definir derivadas e integrais. 
+                    A continuidade garante que a função não apresenta saltos, o que permite aplicar o cálculo de maneira consistente. 
+                    Historicamente, o cálculo foi desenvolvido por Isaac Newton e Gottfried Wilhelm Leibniz no século XVII, 
+                    e suas aplicações abrangem física, engenharia, economia, biologia e muitas outras áreas.
+                </p>
+                <figure>
+                    <img src="https://s2.glbimg.com/5aUUuVCJkKibfgtZZs88i4pG8ks=/e.glbimg.com/og/ed/f/original/2017/08/18/colagem_sem_titulo.jpg"
+                         alt="Isaac Newton e Gottfried"
+                         class="imagem-conteudo"> 
+                    <figcaption>Isaac Newton e Gottfried Wilhelm Leibniz, os desenvolvedores do Cálculo.</figcaption>
+                </figure>
+                <p>A seguir um vídeo introdutório para o Cálculo: </p>
+                <a href="https://youtu.be/jQI0bsCtdws?si=BXG4zIoAuVndWTFJ" target="_blank">
+                    <img src="https://img.youtube.com/vi/jQI0bsCtdws/hqdefault.jpg"
+                         alt="Vídeo sobre cálculo"
+                         class="youtube-thumb">
+                </a>
+            </section>
+
+            <!-- Pré-Cálculo -->
+            <section class="descricao" id="pre-calculo">
+                <h1>PRÉ-CÁLCULO</h1>
+                <p>
+                    O pré-cálculo é uma disciplina que prepara o estudante para o estudo do cálculo. 
+                    Ele reúne conceitos de álgebra, funções, trigonometria e análise de gráficos, criando uma base sólida para o estudo de limites, derivadas e integrais. 
+                    O pré-cálculo não apenas reforça habilidades algébricas, mas também introduz a compreensão de relações matemáticas de maneira mais profunda.
+                </p>
+
+                <h1>Álgebra e Revisão de Funções</h1>
+                <p>O pré-cálculo revisita tópicos importantes de álgebra, essenciais para resolver problemas mais complexos. Entre os principais conteúdos estão:</p>
+                <ul>
+                    <li>Equações e inequações: lineares, quadráticas, exponenciais e logarítmicas.</li>
+                    <li>Sistemas de equações: métodos de substituição, adição e matrizes.</li>
+                    <li>Funções e suas representações: domínio, imagem, gráficos e operações com funções.</li>
+                </ul>
+                <figure>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Polynomialdeg2.svg"
+                         alt="Gráfico"
+                         class="imagem-conteudo"> 
+                    <figcaption>Gráfico de uma função quadrática.</figcaption>
+                </figure>
+
+                <h1>Funções e Suas Propriedades</h1>
+                <p>
+                    Funções são o coração do pré-cálculo. Compreender seus tipos e comportamentos é essencial para o estudo do cálculo. Alguns tipos de funções estudados incluem:
+                </p>
+                <ul>
+                    <li>Funções polinomiais: do 1º ao n-ésimo grau.</li>
+                    <li>Funções racionais: razão entre polinômios.</li>
+                    <li>Funções exponenciais e logarítmicas: crescimento, decrescimento e aplicações.</li>
+                    <li>Funções trigonométricas: seno, cosseno, tangente e suas transformações.</li>
+                </ul>
+                <figure>
+                    <img src="https://static.todamateria.com.br/upload/gr/af/graficosdealgumasfuncoes-0.jpg"
+                         alt="Funções"
+                         class="imagem-conteudo"> 
+                    <figcaption>Diferentes tipos de Função.</figcaption>
+                </figure>
+
+                <h1>Trigonometria</h1>
+                <p>
+                    A trigonometria no pré-cálculo vai além de calcular lados e ângulos de triângulos. 
+                    Ela introduz funções trigonométricas e suas aplicações em análise de gráficos e modelagem de fenômenos periódicos.
+                </p>
+                <ul>
+                    <li>Razões trigonométricas básicas: seno, cosseno e tangente.</li>
+                    <li>Identidades trigonométricas fundamentais: sin²x + cos²x = 1 e outras.</li>
+                    <li>Transformações de funções trigonométricas: amplitude, período e deslocamento.</li>
+                    <li>Aplicações em problemas de movimento periódico e ondas.</li>
+                </ul>
+                <figure>
+                    <img src="https://static.todamateria.com.br/upload/58/58/585845b6437cd-circulo-trigonometrico.jpg"
+                         alt="Círculo Trigonométrico"
+                         class="imagem-conteudo"> 
+                    <figcaption>Círculo Trigonométrico.</figcaption>
+                </figure>
+            </section>
+
+            <!-- Limites -->
+            <section class="descricao" id="limites">
+                <h1>LIMITES</h1>
+                <p>
+                    O limite de uma função é o valor que a função se aproxima quando a variável x chega perto de um determinado ponto. 
+                    Mesmo que a função não esteja definida exatamente nesse ponto, podemos usar o limite para entender seu comportamento. 
+                    Por exemplo, ao estudar como uma função cresce ou diminui perto de um valor específico, usamos limites para descrever essa aproximação.
+                    $$\lim_{x \to 0} f(x)$$
+                </p>
+                <p>A seguir um vídeo introdutório para os Limites: </p>
+                <a href="https://www.youtube.com/watch?v=DkCHV5Kbx4o" target="_blank">
+                    <img src="https://img.youtube.com/vi/DkCHV5Kbx4o/hqdefault.jpg"
+                         alt="Vídeo sobre limites"
+                         class="youtube-thumb">
+                </a>
+            </section>
+
+            <!-- Derivadas -->
+            <section class="descricao" id="derivadas">
+                <h1>DERIVADAS</h1>
+                <p>
+                    O conceito de derivada é fundamental no cálculo e está diretamente ligado aos limites. 
+                    A derivada de uma função mede como a função varia em um ponto específico, ou seja, indica a taxa de mudança da função em relação à variável x. 
+                    Em termos simples, é como descobrir a inclinação da curva em um ponto.
+                </p>
+                <figure>
+                    <img src="https://lh5.googleusercontent.com/proxy/vwOaQ9EYPl8wMOASWje0OUXQCFBB-J6R0TaRHUc8Drixnp1L6CU-j4recFG2kgdc_zdKFyf2HamDaAULEH8IcxGlVG2WA-ioNz9D_6xMFWnrjsyCAQ"
+                         alt="Tangente"
+                         class="imagem-conteudo"> 
+                    <figcaption>Tangente à curva em um ponto.</figcaption>
+                </figure>
+                <p>A derivada é usada em diversas situações do dia a dia e da ciência, como:</p>
+                <ul>
+                    <li>Determinar velocidade a partir da posição de um objeto ao longo do tempo;</li>
+                    <li>Encontrar máximos e mínimos de funções, importante em economia, engenharia e física;</li>
+                    <li>Estudar o comportamento de gráficos, como crescimento ou decrescimento;</li>
+                </ul>
+                <p>A derivada de uma função f(x) em um ponto x é definida pelo limite:
+                    $$f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}$$
+                </p>
+
+                <p>Isso mostra como a derivada nasce do conceito de limite: ela mede a mudança da função em um intervalo infinitamente pequeno.</p>
+                <p>Existem regras básicas para calcular derivadas de forma mais rápida, como:</p>
+                <ul>
+                    <li>A derivada de uma constante é zero;</li>
+                    <li>A derivada de xⁿ é n·xⁿ⁻¹;</li>
+                    <li>Derivada da soma é a soma das derivadas;</li>
+                    <li>Derivada de um produto ou quociente segue regras específicas</li>
+                </ul>
+                <p>A seguir um vídeo introdutório para as Derivadas: </p>
+                <a href="https://www.youtube.com/live/4BBIBpyQgwQ?si=7y2vcSx76XOdmCiW" target="_blank">
+                    <img src="https://img.youtube.com/vi/4BBIBpyQgwQ/maxresdefault.jpg"
+                         alt="Vídeo sobre derivadas"
+                         class="youtube-thumb">
+                </a>
+            </section>
+
+            <!-- Integrais -->
+            <section class="descricao" id="integrais">
+                <h1>INTEGRAIS</h1>
+                <p>
+                    O conceito de integral é outro pilar do cálculo e está ligado à soma acumulada de valores de uma função. 
+                    De forma simples, a integral mede a área sob a curva de uma função em um intervalo de valores de x.
+                </p>
+                <figure>
+                    <img src="https://s1.static.brasilescola.uol.com.br/be/e/Untitled-8(46).jpg"
+                         alt="Área sob uma curva"
+                         class="imagem-conteudo"> 
+                    <figcaption>Área sob uma curva.</figcaption>
+                </figure>
+                <p>Existem dois tipos principais de integrais:</p>
+                <ul>
+                    <li>Integral definida: calcula a área exata sob a curva entre dois pontos a e b;</li>
+                    <li>Integral indefinida: representa a família de funções cuja derivada é a função original, sem limites específicos</li>
+                </ul>
+                <p>
+                    A integral está relacionada à derivada: a derivada de uma função indica a taxa de variação, 
+                    enquanto a integral acumula essas variações para encontrar, por exemplo, distâncias, áreas ou volumes.
+                </p>
+                <p>
+                    A integral definida de uma função f(x) entre a e b é representada por:
+                                \[
+                                \int_a^b f(x) \, dx
+                                \]
+
+                </p>
+                <p>
+                    Isso indica que estamos somando infinitesimalmente os valores de f(x) entre os limites a e b. Já a integral indefinida é escrita como:
+                        \[
+                        \int f(x) \, dx = F(x) + C
+                        \]
+                </p>
+    
+                <p>onde F(x) é a função cuja derivada é f(x), e C é a constante de integração.</p>
+                <p>A seguir um vídeo introdutório para as Integrais:</p>
+                <a href="https://youtu.be/m1Rl2zDwgos?si=fY2oEvMonMnMZmQH" target="_blank">
+                    <img src="https://img.youtube.com/vi/m1Rl2zDwgos/hqdefault.jpg"
+                         alt="Vídeo sobre integrais"
+                         class="youtube-thumb">
+                </a>
+            </section>
+
+            <!-- Áreas de Aplicação -->
+            <section class="descricao" id="aplicacoes">
+                <h1>ÁREAS DE APLICAÇÃO</h1>
+                <a>O cálculo é uma ferramenta fundamental em diversas áreas do conhecimento, sendo amplamente utilizado para modelar e resolver problemas que envolvem mudanças e quantidades contínuas, sendo assim aplicado em diversas áreas.</a>
+                <h1>Física</h1>
+                <p>O cálculo é usado para analisar movimentos, forças, energia e fenômenos naturais que envolvem variação contínua.</p>
+                <h1>Engenharia</h1>
+                <p>Essencial para projetar estruturas, circuitos, sistemas de controle e otimizar processos industriais.</p>
+                <h1>Economia</h1>
+                <p>Ajuda a estudar crescimento, otimização de lucros, minimização de custos e análise de mercados.</p>
+                <h1>Biologia</h1>
+                <p>Utilizado para modelar populações, crescimento de organismos e processos de difusão de substâncias.</p>
+                <h1>Informática</h1>
+                <p>Aplicado em gráficos, simulações, processamento de imagens e algoritmos de aprendizado de máquina.</p>
+                <h1>Outras áreas</h1>
+                <p>O cálculo também é relevante em química, medicina, meteorologia e em qualquer campo que envolva previsão e análise de fenômenos complexos.</p>
+            </section>
+        <!-- MAIS CONTEÚDO -->
+        <section class="descricao" id="mais-conteudo">
+            <h1>MAIS CONTEÚDO</h1>
+
+            <p>
+                Aqui você encontra materiais complementares para aprofundar seus estudos em Cálculo,
+                incluindo canais, sites confiáveis e livros recomendados.
+            </p>
+
+            <!-- Vídeos -->
+            <h2>Canais</h2>
+            <ul class="lista-recursos">
+                <li>
+                    <a href="https://www.youtube.com/@Murakami." target="_blank">Prof. MURAKAMI - MATEMÁTICA RAPIDOLA</a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@OmatematicoGrings" target="_blank">omatematico.com</a>
+                </li>   
+                <li>
+                    <a href="https://www.youtube.com/@equacionamatematica" target="_blank">Equaciona com Paulo Pereira</a>
+                </li>
+            </ul>
+
+            <!-- Sites -->
+            <h2>Sites Educacionais</h2>
+            <ul class="lista-recursos">
+                <li>
+                    <a href="http://www.mpmatos.com.br/page_8.html" target="_blank">MP Matos - O que é Cálculo ?</a>
+                </li>
+                <li>
+                    <a href="https://www.todamateria.com.br/limite-de-uma-funcao-o-que-e-e-aprenda-a-calcular-com-exercicios/" target="_blank">Toda Matéria - Limite de uma função: o que é e aprenda a calcular (com exercícios)</a>
+                </li>
+                <li>
+                    <a href="https://brasilescola.uol.com.br/matematica/area-sob-uma-curva.htm" target="_blank">Brasil Escola - Área sob uma curva</a>
+                </li>
+                <li>
+                    <a href="https://www.todamateria.com.br/funcao/" target="_blank">Toda Matéria - Função</a>
+                </li>
+                <li>
+                    <a href="https://mat-loch.blogspot.com/" target="_blank">Math-Loch</a>
+                </li>
+            </ul>
+
+            <!-- Livros -->
+            <h2>Livros Recomendados</h2>
+            <ul class="lista-recursos livros">
+                <li>STEWART, James – Cálculo, Volume 1</li>
+                <li>GUIDORIZZI, Hamilton – Um Curso de Cálculo</li>
+                <li>LEITHOLD, Louis – O Cálculo com Geometria Analítica</li>
+                <li>CONDORI, Luciano - Cálculo Diferencial e Integral: Limites, Derivadas e Integrais</li>
+            </ul>
+        </section>
+
+
+        </section> <!-- Fim Conteúdo -->
+
+        <!-- Rodapé -->
+        <footer class="rodape">
+            <div class="rodape-conteudo">
+                <h2>Cálculo</h2>
+                <p>
+                    Um blog educacional dedicado ao estudo de Cálculo, 
+                    explorando limites, derivadas, integrais e suas aplicações.
+                </p>
+                <nav class="rodape-links">
+                    <a href="#">Início</a>
+                    <a href="#">Tópicos</a>
+                    <a href="#">Contato</a>
+                </nav>
+            </div>
+            <div class="rodape-copy">
+                <p>© 2025 Calculus — Todos os direitos reservados</p>
+            </div>
+        </footer>
+
+    </main>
+<button id="btn-topicos" aria-label="Voltar aos tópicos">
+    ☰ Tópicos
+</button>
+    <script src="script.js"></script>
+</body>
+</html>

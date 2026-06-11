@@ -1,0 +1,326 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background-color: white;
+    font-family: "Verdana", sans-serif;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background-color: #15009c;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+/* ===== BOAS-VINDAS ===== */
+.boas-vindas {
+    background-color: #f5f5f5;
+    padding: 25px 30px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin-left: 30px;
+    color: #333;
+}
+
+/* Título */
+.boas-vindas h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #15009c;
+}
+
+/* Texto */
+.boas-vindas p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+
+/* ===== LAYOUT SUPERIOR ===== */
+.layout-topo {
+    display: flex;
+    justify-content: flex-start;
+    padding: 40px;
+}
+
+/* ===== CARD DE TÓPICOS ===== */
+.topicos {
+    background-color: #7ED957;
+    padding: 25px 30px;
+    border-radius: 20px;
+    width: 260px;
+}
+
+/* TÍTULO DOS TÓPICOS */
+#tituloTopicos {
+    background: none;
+    padding: 0;
+    margin-bottom: 15px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* LISTA DE TÓPICOS (escondida por padrão) */
+#listaTopicos {
+    list-style-type: disc;
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+
+    /* efeito dropdown */
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+/* MOSTRA OS TÓPICOS AO PASSAR O MOUSE */
+.topicos:hover #listaTopicos {
+    max-height: 500px; /* altura suficiente para todos os itens */
+    opacity: 1;
+    margin-top: 10px;
+}
+#listaTopicos li {
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#listaTopicos li:hover {
+    color: white;
+    background-color: #5fbf3f;
+    padding-left: 8px;
+    border-radius: 5px;
+}
+
+#listaTopicos a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    padding: 4px 6px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#listaTopicos a:hover {
+    background-color: #5fbf3f;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== CONTEÚDO ABAIXO ===== */
+.conteudo {
+    padding: 20px 40px 40px 40px;
+}
+
+/* CAIXAS DE TEXTO */
+.descricao {
+    max-width: 900px; /* largura máxima opcional */
+    margin: 30px 0;   /* apenas margem vertical */
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 20px 25px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    color: #333333;
+}
+
+/* TÍTULOS DO CONTEÚDO */
+.descricao h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.descricao p {
+    margin-bottom: 20px; /* distância entre o texto e o vídeo */
+}
+
+ul {
+    padding-left: 40px; /* aumenta a distância das bolinhas em relação à margem esquerda */
+    margin-bottom: 10px; 
+}
+
+/* Vídeos */
+video {
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 100%; /* Largura completa do container */
+    max-width: 900px; /* Limita a largura máxima do vídeo */
+    display: block; /* Garante que o vídeo ocupe toda a largura disponível */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.youtube-thumb {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.youtube-thumb:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+/* Imagens dentro do conteúdo */
+.imagem-conteudo {
+    width: 100%;            /* ocupa toda a largura disponível */
+    max-width: 600px;       /* largura máxima */
+    display: block;         /* garante que seja bloco */
+    margin: 20px auto;      /* 20px em cima e embaixo, centraliza horizontalmente */
+    border-radius: 10px;    /* cantos arredondados */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;        /* efeito visual de clicável, opcional */
+}
+
+figure {
+    margin: 20px 0;       /* espaço acima e abaixo da figura */
+    text-align: center;   /* centraliza a imagem e a legenda */
+}
+
+figcaption {
+    font-size: 14px;       /* tamanho da legenda menor que o texto */
+    color: #555555;        /* cor cinza para contraste suave */
+    margin-top: 8px;       /* distância entre a imagem e a legenda */
+    font-style: italic;    /* opcional: deixa a legenda em itálico */
+}
+
+
+.imagem-conteudo:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+/* ===== RODAPÉ ===== */
+.rodape {
+    background-color: #15009c;
+    color: white;
+    margin-top: 60px;
+    font-family: "Verdana", sans-serif;
+}
+
+.rodape-conteudo {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.rodape-conteudo h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.rodape-conteudo p {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+}
+
+.rodape-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.rodape-links a {
+    color: #7ED957;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.rodape-links a:hover {
+    color: white;
+}
+
+.rodape-copy {
+    background-color: #0f0075;
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ===== MAIS CONTEÚDO ===== */
+#mais-conteudo h2 {
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #15009c;
+    font-family: "Cormorant Garamond", serif;
+}
+
+/* Lista de recursos */
+.lista-recursos {
+    list-style-type: disc;
+    padding-left: 40px;
+    margin-bottom: 20px;
+}
+
+/* Links */
+.lista-recursos a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.lista-recursos a:hover {
+    color: #15009c;
+    text-decoration: underline;
+}
+
+/* Lista de livros */
+.lista-recursos.livros li {
+    font-style: italic;
+}
+
+/* ===== BOTÃO VOLTAR AOS TÓPICOS ===== */
+#btn-topicos {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    background-color: #15009c;
+    color: white;
+    border: none;
+    border-radius: 50px;
+
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    display: none; /* começa escondido */
+    z-index: 1000;
+
+    transition: all 0.3s ease;
+}
+
+#btn-topicos:hover {
+    background-color: #0f0075;
+    transform: translateY(-3px);
+}
