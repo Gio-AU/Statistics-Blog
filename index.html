@@ -3,340 +3,833 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog de Cálculo</title>
+    <title>Blog de Estatística</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
     <script id="MathJax-script" async
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
     </script>
 </head>
 
 <body>
-    <header>
-        <h1>ESTATISTICA</h1>
-    </header>
+<header>
+    <h1>Giovani Augusto da Silva</h1>
+</header>
 
-    <main>
-        <!-- Seção de Tópicos -->
-      <section class="layout-topo">
+<header>
+    <h1>ESTATÍSTICA</h1>
+</header>
 
-    <!-- CARD DE TÓPICOS -->
-    <section class="topicos" id="containerTopicos">
-        <h2 id="tituloTopicos">Tópicos</h2>
-        <ul id="listaTopicos">
-            <li><a href="#calculo">O que é cálculo ?</a></li>
-            <li><a href="#pre-calculo">Pré-Cálculo</a></li>
-            <li><a href="#limites">Limites</a></li>
-            <li><a href="#derivadas">Derivadas</a></li>
-            <li><a href="#integrais">Integrais</a></li>
-            <li><a href="#aplicacoes">Áreas de Aplicação</a></li>
-            <li><a href="#mais-conteudo">Mais Conteúdo</a></li>
-        </ul>
-    </section>
 
-    <!-- BOAS-VINDAS -->
-    <section class="boas-vindas">
-        <h2>Seja bem-vindo 👋</h2>
-        <p>
-            Este blog foi criado para ajudar no estudo de Cálculo.
-        </p>
-        <p>
-            Utilize o menu de tópicos ao lado para navegar pelos conteúdos
-            e aprofundar seus conhecimentos de forma organizada.
-        </p>
-    </section>
+<main>
 
-</section>
+    <!-- TOPO -->
+    <section class="layout-topo">
 
-        <!-- Conteúdo -->
-        <section class="conteudo" id="calculo">
+        <!-- MENU DE TÓPICOS -->
+        <section class="topicos" id="containerTopicos">
 
-            <!-- O que é Cálculo -->
-            <section class="descricao">
-                <h1>O QUE É CÁLCULO ?</h1>
-                <p>
-                    Cálculo é um ramo da matemática que estuda as mudanças e as variações de quantidades, 
-                    permitindo analisar fenômenos que envolvem movimento, crescimento ou taxas de variação. 
-                    Seu conceito central envolve duas ideias fundamentais: derivadas e integrais. 
-                    A derivada mede a taxa de variação de uma função em relação a uma variável, ou seja, como algo muda instantaneamente. 
-                    A integral, por outro lado, calcula a acumulação de quantidades, como áreas sob curvas ou volumes, permitindo somar infinitesimais de forma precisa. 
-                    Os fundamentos do cálculo estão apoiados em conceitos de limite, continuidade, função e infinitesimais. 
-                    O limite é a ideia de aproximar valores cada vez mais próximos de um ponto, sendo crucial para definir derivadas e integrais. 
-                    A continuidade garante que a função não apresenta saltos, o que permite aplicar o cálculo de maneira consistente. 
-                    Historicamente, o cálculo foi desenvolvido por Isaac Newton e Gottfried Wilhelm Leibniz no século XVII, 
-                    e suas aplicações abrangem física, engenharia, economia, biologia e muitas outras áreas.
-                </p>
-                <figure>
-                    <img src="https://s2.glbimg.com/5aUUuVCJkKibfgtZZs88i4pG8ks=/e.glbimg.com/og/ed/f/original/2017/08/18/colagem_sem_titulo.jpg"
-                         alt="Isaac Newton e Gottfried"
-                         class="imagem-conteudo"> 
-                    <figcaption>Isaac Newton e Gottfried Wilhelm Leibniz, os desenvolvedores do Cálculo.</figcaption>
-                </figure>
-                <p>A seguir um vídeo introdutório para o Cálculo: </p>
-                <a href="https://youtu.be/jQI0bsCtdws?si=BXG4zIoAuVndWTFJ" target="_blank">
-                    <img src="https://img.youtube.com/vi/jQI0bsCtdws/hqdefault.jpg"
-                         alt="Vídeo sobre cálculo"
-                         class="youtube-thumb">
-                </a>
-            </section>
+            <h2 id="tituloTopicos">Tópicos</h2>
 
-            <!-- Pré-Cálculo -->
-            <section class="descricao" id="pre-calculo">
-                <h1>PRÉ-CÁLCULO</h1>
-                <p>
-                    O pré-cálculo é uma disciplina que prepara o estudante para o estudo do cálculo. 
-                    Ele reúne conceitos de álgebra, funções, trigonometria e análise de gráficos, criando uma base sólida para o estudo de limites, derivadas e integrais. 
-                    O pré-cálculo não apenas reforça habilidades algébricas, mas também introduz a compreensão de relações matemáticas de maneira mais profunda.
-                </p>
+                <ul id="listaTopicos">
+        <li><a href="#historia">História da Estatística</a></li>
+        <li><a href="#estatistica-descritiva">Estatística Descritiva</a></li>
+        <li><a href="#probabilidade">Probabilidade</a></li>
+        <li><a href="#probabilidade-condicional">Probabilidade Condicional</a></li>
+        <li><a href="#correlacao-regressao">Correlação e Regressão Linear</a></li>
+        <li><a href="#variaveis">Variáveis Aleatórias Discretas</a></li>
+        <li><a href="#poisson">Distribuição de Poisson</a></li>
+        <li><a href="#binomial">Distribuição Binomial</a></li>
+        <li><a href="#normal">Distribuição Normal (Gaussiana)</a></li>
+        <li><a href="#mais-conteudo">Mais Conteúdo</a></li>
+    </ul>
 
-                <h1>Álgebra e Revisão de Funções</h1>
-                <p>O pré-cálculo revisita tópicos importantes de álgebra, essenciais para resolver problemas mais complexos. Entre os principais conteúdos estão:</p>
-                <ul>
-                    <li>Equações e inequações: lineares, quadráticas, exponenciais e logarítmicas.</li>
-                    <li>Sistemas de equações: métodos de substituição, adição e matrizes.</li>
-                    <li>Funções e suas representações: domínio, imagem, gráficos e operações com funções.</li>
-                </ul>
-                <figure>
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Polynomialdeg2.svg"
-                         alt="Gráfico"
-                         class="imagem-conteudo"> 
-                    <figcaption>Gráfico de uma função quadrática.</figcaption>
-                </figure>
+        </section>
 
-                <h1>Funções e Suas Propriedades</h1>
-                <p>
-                    Funções são o coração do pré-cálculo. Compreender seus tipos e comportamentos é essencial para o estudo do cálculo. Alguns tipos de funções estudados incluem:
-                </p>
-                <ul>
-                    <li>Funções polinomiais: do 1º ao n-ésimo grau.</li>
-                    <li>Funções racionais: razão entre polinômios.</li>
-                    <li>Funções exponenciais e logarítmicas: crescimento, decrescimento e aplicações.</li>
-                    <li>Funções trigonométricas: seno, cosseno, tangente e suas transformações.</li>
-                </ul>
-                <figure>
-                    <img src="https://static.todamateria.com.br/upload/gr/af/graficosdealgumasfuncoes-0.jpg"
-                         alt="Funções"
-                         class="imagem-conteudo"> 
-                    <figcaption>Diferentes tipos de Função.</figcaption>
-                </figure>
+        <!-- BOAS VINDAS -->
+        <section class="boas-vindas">
 
-                <h1>Trigonometria</h1>
-                <p>
-                    A trigonometria no pré-cálculo vai além de calcular lados e ângulos de triângulos. 
-                    Ela introduz funções trigonométricas e suas aplicações em análise de gráficos e modelagem de fenômenos periódicos.
-                </p>
-                <ul>
-                    <li>Razões trigonométricas básicas: seno, cosseno e tangente.</li>
-                    <li>Identidades trigonométricas fundamentais: sin²x + cos²x = 1 e outras.</li>
-                    <li>Transformações de funções trigonométricas: amplitude, período e deslocamento.</li>
-                    <li>Aplicações em problemas de movimento periódico e ondas.</li>
-                </ul>
-                <figure>
-                    <img src="https://static.todamateria.com.br/upload/58/58/585845b6437cd-circulo-trigonometrico.jpg"
-                         alt="Círculo Trigonométrico"
-                         class="imagem-conteudo"> 
-                    <figcaption>Círculo Trigonométrico.</figcaption>
-                </figure>
-            </section>
-
-            <!-- Limites -->
-            <section class="descricao" id="limites">
-                <h1>LIMITES</h1>
-                <p>
-                    O limite de uma função é o valor que a função se aproxima quando a variável x chega perto de um determinado ponto. 
-                    Mesmo que a função não esteja definida exatamente nesse ponto, podemos usar o limite para entender seu comportamento. 
-                    Por exemplo, ao estudar como uma função cresce ou diminui perto de um valor específico, usamos limites para descrever essa aproximação.
-                    $$\lim_{x \to 0} f(x)$$
-                </p>
-                <p>A seguir um vídeo introdutório para os Limites: </p>
-                <a href="https://www.youtube.com/watch?v=DkCHV5Kbx4o" target="_blank">
-                    <img src="https://img.youtube.com/vi/DkCHV5Kbx4o/hqdefault.jpg"
-                         alt="Vídeo sobre limites"
-                         class="youtube-thumb">
-                </a>
-            </section>
-
-            <!-- Derivadas -->
-            <section class="descricao" id="derivadas">
-                <h1>DERIVADAS</h1>
-                <p>
-                    O conceito de derivada é fundamental no cálculo e está diretamente ligado aos limites. 
-                    A derivada de uma função mede como a função varia em um ponto específico, ou seja, indica a taxa de mudança da função em relação à variável x. 
-                    Em termos simples, é como descobrir a inclinação da curva em um ponto.
-                </p>
-                <figure>
-                    <img src="https://lh5.googleusercontent.com/proxy/vwOaQ9EYPl8wMOASWje0OUXQCFBB-J6R0TaRHUc8Drixnp1L6CU-j4recFG2kgdc_zdKFyf2HamDaAULEH8IcxGlVG2WA-ioNz9D_6xMFWnrjsyCAQ"
-                         alt="Tangente"
-                         class="imagem-conteudo"> 
-                    <figcaption>Tangente à curva em um ponto.</figcaption>
-                </figure>
-                <p>A derivada é usada em diversas situações do dia a dia e da ciência, como:</p>
-                <ul>
-                    <li>Determinar velocidade a partir da posição de um objeto ao longo do tempo;</li>
-                    <li>Encontrar máximos e mínimos de funções, importante em economia, engenharia e física;</li>
-                    <li>Estudar o comportamento de gráficos, como crescimento ou decrescimento;</li>
-                </ul>
-                <p>A derivada de uma função f(x) em um ponto x é definida pelo limite:
-                    $$f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}$$
-                </p>
-
-                <p>Isso mostra como a derivada nasce do conceito de limite: ela mede a mudança da função em um intervalo infinitamente pequeno.</p>
-                <p>Existem regras básicas para calcular derivadas de forma mais rápida, como:</p>
-                <ul>
-                    <li>A derivada de uma constante é zero;</li>
-                    <li>A derivada de xⁿ é n·xⁿ⁻¹;</li>
-                    <li>Derivada da soma é a soma das derivadas;</li>
-                    <li>Derivada de um produto ou quociente segue regras específicas</li>
-                </ul>
-                <p>A seguir um vídeo introdutório para as Derivadas: </p>
-                <a href="https://www.youtube.com/live/4BBIBpyQgwQ?si=7y2vcSx76XOdmCiW" target="_blank">
-                    <img src="https://img.youtube.com/vi/4BBIBpyQgwQ/maxresdefault.jpg"
-                         alt="Vídeo sobre derivadas"
-                         class="youtube-thumb">
-                </a>
-            </section>
-
-            <!-- Integrais -->
-            <section class="descricao" id="integrais">
-                <h1>INTEGRAIS</h1>
-                <p>
-                    O conceito de integral é outro pilar do cálculo e está ligado à soma acumulada de valores de uma função. 
-                    De forma simples, a integral mede a área sob a curva de uma função em um intervalo de valores de x.
-                </p>
-                <figure>
-                    <img src="https://s1.static.brasilescola.uol.com.br/be/e/Untitled-8(46).jpg"
-                         alt="Área sob uma curva"
-                         class="imagem-conteudo"> 
-                    <figcaption>Área sob uma curva.</figcaption>
-                </figure>
-                <p>Existem dois tipos principais de integrais:</p>
-                <ul>
-                    <li>Integral definida: calcula a área exata sob a curva entre dois pontos a e b;</li>
-                    <li>Integral indefinida: representa a família de funções cuja derivada é a função original, sem limites específicos</li>
-                </ul>
-                <p>
-                    A integral está relacionada à derivada: a derivada de uma função indica a taxa de variação, 
-                    enquanto a integral acumula essas variações para encontrar, por exemplo, distâncias, áreas ou volumes.
-                </p>
-                <p>
-                    A integral definida de uma função f(x) entre a e b é representada por:
-                                \[
-                                \int_a^b f(x) \, dx
-                                \]
-
-                </p>
-                <p>
-                    Isso indica que estamos somando infinitesimalmente os valores de f(x) entre os limites a e b. Já a integral indefinida é escrita como:
-                        \[
-                        \int f(x) \, dx = F(x) + C
-                        \]
-                </p>
-    
-                <p>onde F(x) é a função cuja derivada é f(x), e C é a constante de integração.</p>
-                <p>A seguir um vídeo introdutório para as Integrais:</p>
-                <a href="https://youtu.be/m1Rl2zDwgos?si=fY2oEvMonMnMZmQH" target="_blank">
-                    <img src="https://img.youtube.com/vi/m1Rl2zDwgos/hqdefault.jpg"
-                         alt="Vídeo sobre integrais"
-                         class="youtube-thumb">
-                </a>
-            </section>
-
-            <!-- Áreas de Aplicação -->
-            <section class="descricao" id="aplicacoes">
-                <h1>ÁREAS DE APLICAÇÃO</h1>
-                <a>O cálculo é uma ferramenta fundamental em diversas áreas do conhecimento, sendo amplamente utilizado para modelar e resolver problemas que envolvem mudanças e quantidades contínuas, sendo assim aplicado em diversas áreas.</a>
-                <h1>Física</h1>
-                <p>O cálculo é usado para analisar movimentos, forças, energia e fenômenos naturais que envolvem variação contínua.</p>
-                <h1>Engenharia</h1>
-                <p>Essencial para projetar estruturas, circuitos, sistemas de controle e otimizar processos industriais.</p>
-                <h1>Economia</h1>
-                <p>Ajuda a estudar crescimento, otimização de lucros, minimização de custos e análise de mercados.</p>
-                <h1>Biologia</h1>
-                <p>Utilizado para modelar populações, crescimento de organismos e processos de difusão de substâncias.</p>
-                <h1>Informática</h1>
-                <p>Aplicado em gráficos, simulações, processamento de imagens e algoritmos de aprendizado de máquina.</p>
-                <h1>Outras áreas</h1>
-                <p>O cálculo também é relevante em química, medicina, meteorologia e em qualquer campo que envolva previsão e análise de fenômenos complexos.</p>
-            </section>
-        <!-- MAIS CONTEÚDO -->
-        <section class="descricao" id="mais-conteudo">
-            <h1>MAIS CONTEÚDO</h1>
+            <h2>Seja bem-vindo 👋</h2>
 
             <p>
-                Aqui você encontra materiais complementares para aprofundar seus estudos em Cálculo,
-                incluindo canais, sites confiáveis e livros recomendados.
+                Este blog foi criado para auxiliar nos estudos de Estatística.
             </p>
 
-            <!-- Vídeos -->
+            <p>
+                Utilize o menu de tópicos para navegar pelos conteúdos.
+            </p>
+
+        </section>
+         <!-- BOAS VINDAS -->
+        <section class="video-aula">
+
+            <h2>VÍDEO</h2>
+<h2>AULAS</h2>
+        </section>
+
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section class="conteudo">
+
+         <!-- HISTÓRIA -->
+        <section class="descricao" id="historia">
+
+            <h1>HISTÓRIA DA ESTATÍSTICA</h1>
+
+            <p>
+             A Estatística tem origem na palavra latina status, que significa Estado, pois inicialmente era utilizada pelos governantes para coletar e organizar informações sobre a população, as riquezas e os recursos de seus territórios. Os primeiros registros estatísticos conhecidos datam da Antiguidade, como os levantamentos realizados no Egito para avaliar os recursos disponíveis para a construção das pirâmides, além de censos e pesquisas promovidos por governantes chineses e egípcios. Nessa época, os povos já registravam dados sobre habitantes, nascimentos, óbitos, riquezas, distribuição de terras e arrecadação de impostos.
+
+        Durante a Idade Média, a coleta de informações tinha principalmente finalidades tributárias e militares, destacando-se os levantamentos de terras pertencentes à Igreja realizados por Pepino e Carlos Magno. No século XVI, surgiram as primeiras análises sistemáticas de dados, acompanhadas da elaboração de tabelas e do uso de números relativos. 
+                    </p>
+                
+        <p>
+        Já no século XVII, a Estatística avançou significativamente na Inglaterra com estudos sobre saúde pública, nascimentos, mortes e comércio. Nesse período, pesquisadores como John Graunt e William Petty buscaram identificar leis quantitativas para explicar fenômenos sociais e políticos. Também foi nessa época que se desenvolveu o Cálculo das Probabilidades, com contribuições de Fermat, Pascal e Huygens, ampliando as possibilidades de aplicação da Estatística.
+
+        </p>
+        <div class="galeria">
+            <figure>
+                <img src="https://cdn.britannica.com/03/11903-004-3101EDBE/Fermat-Roland-Lefevre-Narbonne-City-Museums-France.jpg" alt="História da Estatística" class="imagem-conteudo">
+                <figcaption>Pierre de Fermat</figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://www.sapaviva.com/wp-content/uploads/2017/06/56S.-Simeon-Denis-Poisson-1781-1840-6.jpg" alt="História da Estatística" class="imagem-conteudo">
+                <figcaption>Siméon Denis Poisson</figcaption>
+            </figure>
+        </div>
+    <p>
+    No século XVIII, a Estatística adquiriu caráter científico com Godofredo Achenwall, passando a utilizar tabelas mais completas, gráficos e cálculos de probabilidade. Deixou de ser apenas um registro de dados para se tornar uma ferramenta capaz de tirar conclusões sobre uma população a partir da observação de uma amostra. No século XIX, seu campo de aplicação expandiu-se para áreas como Biologia, Medicina, Física, Psicologia, Indústria, Comércio e Educação, contando com importantes contribuições de Ronald Fisher e Karl Pearson.
+
+    Atualmente, a Estatística é entendida como um conjunto de métodos e técnicas quantitativas utilizados para coletar, organizar, analisar e interpretar dados, permitindo o estudo e a compreensão de fenômenos coletivos. Seu uso é fundamental em praticamente todas as áreas do conhecimento e está baseado em pesquisas científicas planejadas e conduzidas de forma sistemática.
+    </p>
+     <p>A seguir um vídeo introdutório sobre Estatística: </p>
+                <a href="https://www.youtube.com/watch?v=5ctWgFOizkQ" target="_blank">
+                    <img src="https://img.youtube.com/vi/5ctWgFOizkQ/hqdefault.jpg"
+                         alt="Vídeo sobre Estatística"
+                         class="youtube-thumb">
+                </a>
+        </p>
+            </p>
+
+        </section>
+
+  <section class="descricao" id="estatistica-descritiva">
+
+    
+    <h1>ESTATÍSTICA DESCRITIVA</h1>
+
+    <p>
+        A <strong>Estatística Descritiva</strong> é a área da estatística responsável por organizar,
+        resumir e apresentar dados, de forma que eles possam ser facilmente compreendidos.
+    </p>
+
+    <p>
+        Ela não faz previsões nem inferências sobre uma população inteira, mas se concentra na
+        descrição dos dados já coletados.
+    </p>
+
+    <p>
+        Na prática, transforma grandes conjuntos de dados em informações mais simples e úteis,
+        utilizando tabelas, gráficos e medidas numéricas.
+    </p>
+
+    <p><strong>Principais ferramentas:</strong></p>
+
+    <p><strong>1. Tabelas e gráficos</strong></p>
+    <ul>
+        <li>Tabelas de frequência</li>
+        <li>Gráfico de barras</li>
+        <li>Histograma</li>
+        <li>Gráfico de setores (pizza)</li>
+    </ul>
+
+    <p><strong>2. Medidas de tendência central</strong></p>
+    <ul>
+        <li>Média: \( \bar{x} = \frac{\sum x_i}{n} \)</li>
+        <li>Mediana: valor central dos dados ordenados</li>
+        <li>Moda: valor que mais aparece</li>
+    </ul>
+
+    <p><strong>3. Medidas de dispersão</strong></p>
+    <ul>
+        <li>Variância: \( Var(X) \)</li>
+        <li>Desvio padrão: \( \sigma = \sqrt{Var(X)} \)</li>
+        <li>Amplitude: diferença entre o maior e o menor valor</li>
+    </ul>
+
+    <p><strong>Exemplo:</strong></p>
+
+    <p>
+        Se temos as notas de uma turma, a estatística descritiva pode calcular a média,
+        identificar a nota mais frequente, criar gráficos e analisar a variação das notas.
+    </p>
+
+    <p>
+        Em resumo, a Estatística Descritiva serve para organizar e resumir dados,
+        facilitando sua interpretação.
+    </p>
+     <p>A seguir um vídeo que fala sobre a diferença entre a Estatística Descritiva e a Inferencial: </p>
+                <a href="https://www.youtube.com/watch?v=1vI6vwymOwI" target="_blank">
+                    <img src="https://img.youtube.com/vi/1vI6vwymOwI/mqdefault.jpg"
+                         alt="Vídeo sobre Estatística Descritiva"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+
+         <section class="descricao" id="probabilidade">
+
+    
+    <h1>PROBABILIDADE</h1>
+     <p>
+        Probabilidade é um ramo da matemática que estuda a chance de um evento acontecer quando existe incerteza.
+        Em outras palavras, ela serve para medir o quanto algo é provável de ocorrer, como tirar um número em um dado,
+        ganhar um jogo ou até prever a chance de chover.
+    </p>
+
+    <p>
+        Essa medida sempre varia entre 0 e 1, onde 0 significa que o evento é impossível de acontecer,
+        1 significa que é certo, e valores intermediários representam diferentes níveis de chance.
+    </p>
+
+    <p>
+        A forma mais básica de calcular probabilidade é dividindo o número de casos favoráveis pelo número total de casos possíveis.
+        Por exemplo, ao lançar um dado comum de seis lados, a chance de sair o número 3 é de 1 em 6, ou seja, 1/6, aproximadamente 16,7%.
+        Já em uma moeda, a chance de sair cara é 1 em 2, ou 50%.
+    </p>
+
+    <p>
+        Existem diferentes tipos de probabilidade. A probabilidade clássica é baseada em situações ideais, como moedas e dados perfeitos.
+        Já a probabilidade experimental é baseada em observações reais, repetindo experimentos e analisando resultados.
+        Por exemplo, se uma moeda for lançada 1000 vezes e der cara 520 vezes, a probabilidade estimada é 52%.
+    </p>
+
+    <p>
+        Também existe a probabilidade subjetiva, que depende da opinião de uma pessoa, como estimar a chance de passar em uma prova.
+    </p>
+
+    <p>
+        Em eventos independentes, a probabilidade de dois acontecimentos é calculada multiplicando suas chances.
+        Por exemplo, tirar cara duas vezes seguidas em uma moeda é 1/2 × 1/2 = 1/4.
+        Já em eventos condicionais, a chance depende de outro evento já ter acontecido.
+    </p>
+
+    <p>
+        A probabilidade é muito usada na vida real, como em previsão do tempo, jogos, economia, seguros,
+        ciência e inteligência artificial, ajudando a tomar decisões mesmo com incerteza.
+    </p>
+
+     <p>A seguir um vídeo introdutório sobre Probabilidade: </p>
+                <a href="https://www.youtube.com/watch?v=iNCkGogNtKI" target="_blank">
+                    <img src="https://img.youtube.com/vi/iNCkGogNtKI/maxresdefault.jpg"
+                         alt="Vídeo sobre Probabilidade"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+
+         <section class="descricao" id="probabilidade-condicional">
+
+    
+    <h1>PROBABILIDADE CONDICIONAL</h1>
+
+    <p>
+        A <strong>probabilidade condicional</strong> é um conceito da probabilidade que descreve a chance de um evento ocorrer
+        quando já se sabe que outro evento aconteceu. Em vez de analisar todo o espaço amostral, ela restringe a análise
+        apenas aos casos em que o evento dado já ocorreu.
+    </p>
+
+    <p>
+        Sejam dois eventos \(A\) e \(B\), a probabilidade de \(A\) dado \(B\) é representada por:
+    </p>
+
+    <p>
+        \[
+        P(A \mid B)
+        \]
+    </p>
+
+    <p>
+        que se lê “probabilidade de A dado B”. A ideia é que, sabendo que \(B\) ocorreu, o conjunto de possibilidades
+        passa a ser apenas aqueles em que \(B\) é verdadeiro.
+    </p>
+
+    <p><strong>Definição matemática:</strong></p>
+
+    <p>
+        \[
+        P(A \mid B) = \frac{P(A \cap B)}{P(B)}, \quad \text{com } P(B) > 0
+        \]
+    </p>
+
+    <p>
+        onde \(P(A \cap B)\) é a probabilidade de \(A\) e \(B\) ocorrerem simultaneamente, e \(P(B)\) é a probabilidade
+        de \(B\) ocorrer.
+    </p>
+
+    <p>
+        Um exemplo clássico ajuda a entender: em um baralho de 52 cartas, seja \(A\) o evento “tirar um Ás” e \(B\) o evento
+        “tirar uma carta de copas”. Sabendo que a carta é de copas, o espaço amostral reduz-se a 13 cartas. Como apenas uma
+        delas é o Ás de copas, temos:
+    </p>
+
+    <p>
+        \[
+        P(A \mid B) = \frac{1}{13}
+        \]
+    </p>
+
+    <p>
+        Esse conceito é importante porque a informação altera as probabilidades. Por exemplo, a chance de uma pessoa estar
+        doente pode aumentar se ela apresenta certos sintomas, ou a chance de trânsito intenso pode aumentar em dias de chuva.
+    </p>
+
+    <p>
+        A probabilidade condicional é amplamente utilizada em estatística, medicina, inteligência artificial e tomada de decisão,
+        pois permite atualizar previsões com base em novas informações.
+    </p>
+     <p>A seguir um vídeo introdutório sobre Probabilidade Condicional: </p>
+                <a href="https://www.youtube.com/watch?v=uo16XTg2CIQ" target="_blank">
+                    <img src="https://img.youtube.com/vi/uo16XTg2CIQ/maxresdefault.jpg"
+                         alt="Vídeo sobre Probabilidade Condicional"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+
+         <section class="descricao" id="correlacao-regressao">
+
+    
+    <h1>CORRELAÇÃO REGRESSÃO</h1>
+
+    <p>
+        <strong>Correlação e regressão</strong> são dois conceitos da estatística usados para analisar a relação entre variáveis,
+        mas com objetivos diferentes.
+    </p>
+
+    <p>
+        A <strong>correlação</strong> mede a força e a direção da relação entre duas variáveis. Ela indica se duas variáveis
+        tendem a variar juntas e como isso acontece.
+    </p>
+
+    <p>
+        O coeficiente de correlação de Pearson, representado por \( r \), varia entre:
+    </p>
+
+    <p>
+        \[
+        -1 \leq r \leq 1
+        \]
+    </p>
+
+    <ul>
+        <li>\( r = 1 \): correlação positiva perfeita (as duas variáveis aumentam juntas)</li>
+        <li>\( r = -1 \): correlação negativa perfeita (uma aumenta enquanto a outra diminui)</li>
+        <li>\( r \approx 0 \): não há relação linear significativa</li>
+    </ul>
+
+    <p>
+        A correlação apenas indica associação entre variáveis, sem indicar causa e efeito.
+    </p>
+
+    <p>
+        Já a <strong>regressão</strong> busca modelar e prever o comportamento de uma variável a partir de outra.
+        Enquanto a correlação descreve a relação, a regressão tenta explicá-la e fazer previsões.
+    </p>
+
+    <p><strong>Regressão linear simples:</strong></p>
+
+    <p>
+        \[
+        Y = a + bX
+        \]
+    </p>
+
+    <p>
+        onde \(Y\) é a variável dependente, \(X\) é a variável independente, \(a\) é o intercepto e \(b\) é o coeficiente angular.
+    </p>
+
+    <p>
+        <strong>Exemplo:</strong> relação entre horas de estudo e nota em uma prova. A correlação indica se existe relação entre
+        as variáveis, enquanto a regressão permite estimar a nota com base nas horas de estudo.
+    </p>
+
+    <p>
+        Em resumo, a correlação mede a intensidade e direção da relação entre variáveis, enquanto a regressão permite modelar
+        e prever valores com base nessa relação.
+    </p>
+
+     <p>A seguir um vídeo introdutório sobre Correlação Regrassão: </p>
+                <a href="https://www.youtube.com/watch?v=uF78_zMorHU" target="_blank">
+                    <img src="https://img.youtube.com/vi/uF78_zMorHU/maxresdefault.jpg"
+                         alt="Vídeo sobre Correlação Regrassão"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+       
+
+        <!-- VARIÁVEIS ALEATÓRIAS DISCRETAS -->
+        <section class="descricao" id="variaveis">
+
+            <h1>VARIÁVEIS ALEATÓRIAS DISCRETAS</h1>
+
+           
+    <p>
+        <strong>Variáveis aleatórias discretas</strong> são variáveis que podem assumir apenas um conjunto
+        finito ou enumerável de valores, geralmente associados a contagens.
+    </p>
+
+    <p>
+        Em outras palavras, são variáveis que só podem assumir valores separados, como 0, 1, 2, 3, 4...,
+        sem valores intermediários.
+    </p>
+
+    <p><strong>Exemplos:</strong></p>
+
+    <ul>
+        <li>Número de filhos em uma família (0, 1, 2, 3, ...)</li>
+        <li>Número de alunos em uma sala</li>
+        <li>Número de defeitos em um produto</li>
+        <li>Número de gols em uma partida</li>
+    </ul>
+
+    <p>
+        Não faz sentido, por exemplo, ter 2,7 filhos ou 3,5 alunos, por isso essas variáveis são discretas.
+    </p>
+
+    <p>
+        Formalmente, uma variável aleatória discreta é uma função que associa cada resultado de um experimento
+        aleatório a um valor em um conjunto enumerável:
+    </p>
+
+    <p>
+        \[
+        X \in \{x_1, x_2, x_3, \dots\}
+        \]
+    </p>
+
+    <p>
+        Para variáveis discretas, usamos a função de probabilidade:
+    </p>
+
+    <p>
+        \[
+        P(X = x)
+        \]
+    </p>
+
+    <p>
+        que representa a probabilidade de \( X \) assumir exatamente o valor \( x \).
+    </p>
+
+    <p><strong>Exemplo:</strong> lançamento de um dado</p>
+
+    <p>
+        \[
+        X \in \{1,2,3,4,5,6\}, \quad P(X=x)=\frac{1}{6}
+        \]
+    </p>
+
+    <p><strong>Propriedade importante:</strong></p>
+
+    <p>
+        A soma de todas as probabilidades deve ser igual a 1:
+    </p>
+
+    <p>
+        \[
+        \sum P(X = x_i) = 1
+        \]
+    </p>
+
+    <p>
+        Em resumo, variáveis aleatórias discretas são usadas para contar ocorrências de eventos aleatórios,
+        como números de pessoas, falhas, sucessos ou objetos.
+    </p>
+
+                 <p>A seguir um vídeo introdutório sobre variáveis aleatórias discretas: </p>
+                <a href="https://www.youtube.com/watch?v=wc6qIyg3Iqo" target="_blank">
+                    <img src="https://img.youtube.com/vi/wc6qIyg3Iqo/maxresdefault.jpg"
+                         alt="Vídeo sobre Binominal"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+
+        <!-- DISTRIBUIÇÃO DE POISSON -->
+        <section class="descricao" id="poisson">
+
+            <h1>DISTRIBUIÇÃO DE POISSON</h1>
+
+         <p>
+        A <strong>Distribuição de Poisson</strong> é uma distribuição de
+        probabilidade discreta utilizada para modelar a quantidade de vezes
+        que um determinado evento ocorre em um intervalo fixo de tempo,
+        espaço ou outra unidade de medida, assumindo que os eventos acontecem
+        de forma aleatória e independente. Ela é especialmente adequada para
+        situações em que se deseja contar ocorrências, como o número de chamadas
+        recebidas por uma central telefônica em uma hora, o número de defeitos
+        em um produto ou a quantidade de clientes que chegam a uma loja em
+        determinado período.
+    </p>
+
+    <p>
+        Essa distribuição é definida por um único parâmetro,
+        \( \lambda \) (lambda), que representa o número médio de ocorrências
+        do evento no intervalo considerado. Se uma variável aleatória
+        \( X \) segue uma Distribuição de Poisson com parâmetro
+        \( \lambda \), escreve-se:
+    </p>
+
+    <p>
+        \[
+        X \sim \text{Poisson}(\lambda)
+        \]
+    </p>
+
+    <p>
+        A probabilidade de ocorrerem exatamente \( k \) eventos é dada pela fórmula:
+    </p>
+
+    <p>
+        \[
+        P(X=k)=\frac{e^{-\lambda}\lambda^k}{k!}
+        \]
+    </p>
+
+    <p>
+        em que \( e \) é a constante de Euler
+        (\( e \approx 2,71828 \)), \( \lambda \) é a média de ocorrências,
+        \( k \) é o número de eventos observados e \( k! \) representa o
+        fatorial de \( k \).
+    </p>
+
+    <p>
+        Uma característica importante da Distribuição de Poisson é que sua
+        média e sua variância são iguais ao parâmetro \( \lambda \). Assim:
+    </p>
+
+    <p>
+        \[
+        E(X)=\lambda
+        \]
+    </p>
+
+    <p>
+        e
+    </p>
+
+    <p>
+        \[
+        Var(X)=\lambda
+        \]
+    </p>
+
+    <p>
+        Consequentemente, o desvio padrão é dado por:
+    </p>
+
+    <p>
+        \[
+        \sigma=\sqrt{\lambda}
+        \]
+    </p>
+
+    <p>
+        Por exemplo, se uma empresa recebe, em média, 4 chamadas por minuto
+        (\( \lambda=4 \)), a probabilidade de receber exatamente 2 chamadas
+        em um minuto pode ser calculada por:
+    </p>
+
+    <p>
+        \[
+        P(X=2)=\frac{e^{-4}4^2}{2!}
+        \]
+    </p>
+
+    <p>
+        \[
+        P(X=2)\approx 0,1465
+        \]
+    </p>
+
+    <p>
+        Isso significa que existe aproximadamente 14,65% de chance de ocorrerem
+        exatamente duas chamadas nesse intervalo. A Distribuição de Poisson é
+        amplamente utilizada em áreas como estatística, engenharia, ciência de
+        dados, telecomunicações e teoria das filas, pois permite modelar e
+        analisar fenômenos que envolvem contagem de eventos raros ou aleatórios
+        ao longo do tempo ou do espaço.
+    </p>
+
+         <p>A seguir um vídeo introdutório sobre Poisson: </p>
+       <a href="https://www.youtube.com/watch?v=OIOtwRW-Mc8&pp=ygUWZGlzdHJpYnVpw6fDo28gcG9pc3Nvbg%3D%3D" target="_blank">
+                    <img src="https://img.youtube.com/vi/OIOtwRW-Mc8/maxresdefault.jpg"
+                         alt="Vídeo sobre Poisson"
+                         class="youtube-thumb">
+                </a>
+
+
+        </section>
+
+        <!-- DISTRIBUIÇÃO BINOMIAL -->
+        <section class="descricao" id="binomial">
+
+            <h1>DISTRIBUIÇÃO BINOMIAL</h1>
+
+                    <p>
+                A <strong>Distribuição Binomial</strong> é uma distribuição de probabilidade discreta que modela
+                o número de sucessos em um número fixo de tentativas, quando cada tentativa possui apenas dois
+                resultados possíveis: sucesso ou fracasso.
+            </p>
+
+            <p>
+                Ela é usada quando um experimento é repetido várias vezes sob as mesmas condições e deseja-se
+                calcular a probabilidade de obter uma certa quantidade de sucessos.
+            </p>
+
+            <p>
+                Se uma variável aleatória \( X \) segue uma distribuição binomial, escreve-se:
+            </p>
+
+            <p>
+                \[
+                X \sim \text{Bin}(n, p)
+                \]
+            </p>
+
+            <p>
+                onde \( n \) é o número de tentativas e \( p \) é a probabilidade de sucesso em cada tentativa.
+            </p>
+
+            <p>
+                A função de probabilidade é dada por:
+            </p>
+
+            <p>
+                \[
+                P(X=k)=\binom{n}{k} p^k (1-p)^{n-k}
+                \]
+            </p>
+
+            <p>
+                em que \( \binom{n}{k} \) representa o número de combinações possíveis de \( k \) sucessos em
+                \( n \) tentativas.
+            </p>
+
+            <p>
+                A média da distribuição é:
+            </p>
+
+            <p>
+                \[
+                E(X)=np
+                \]
+            </p>
+
+            <p>
+                e a variância é:
+            </p>
+
+            <p>
+                \[
+                Var(X)=np(1-p)
+                \]
+            </p>
+
+            <p>
+                Por exemplo, se uma moeda justa é lançada 10 vezes (\( n=10 \), \( p=0{,}5 \)), a probabilidade
+                de obter exatamente 6 caras é:
+            </p>
+
+            <p>
+                \[
+                P(X=6)=\binom{10}{6}(0{,}5)^6(0{,}5)^4
+                \]
+            </p>
+
+            <p>
+                A Distribuição Binomial é amplamente utilizada em estatística, ciência de dados, controle de qualidade
+                e qualquer situação que envolva experimentos com dois resultados possíveis (sucesso/fracasso).
+            </p>
+
+
+          <p>A seguir um vídeo introdutório sobre Distribuição Binomial: </p>
+                <a href="https://www.youtube.com/watch?v=e-HhLqrwfpM" target="_blank">
+                    <img src="https://img.youtube.com/vi/e-HhLqrwfpM/maxresdefault.jpg"
+                         alt="Vídeo sobre Binominal"
+                         class="youtube-thumb">
+                </a>
+
+        </section>
+
+        <!-- DISTRIBUIÇÃO NORMAL -->
+        <section class="descricao" id="normal">
+
+            <h1>DISTRIBUIÇÃO NORMAL (GAUSSIANA)</h1>
+
+    <p>
+        A <strong>Distribuição Normal (ou Distribuição Gaussiana)</strong> é uma das distribuições de probabilidade
+        mais importantes da estatística. Ela descreve fenômenos em que os valores tendem a se concentrar em torno
+        de uma média, com menos ocorrências nas extremidades.
+    </p>
+
+    <p>
+        Ela possui um formato de “curva em sino” e é simétrica em torno da média.
+    </p>
+
+    <p>
+        Se uma variável aleatória \( X \) segue uma distribuição normal, escrevemos:
+    </p>
+
+    <p>
+        \[
+        X \sim \mathcal{N}(\mu, \sigma^2)
+        \]
+    </p>
+
+    <p>
+        onde \( \mu \) é a média, \( \sigma \) é o desvio padrão e \( \sigma^2 \) é a variância.
+    </p>
+
+    <p>
+        A função densidade de probabilidade é dada por:
+    </p>
+
+    <p>
+        \[
+        f(x)=\frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}
+        \]
+    </p>
+
+    <p><strong>Características importantes:</strong></p>
+
+    <ul>
+        <li>É simétrica em torno da média \( \mu \)</li>
+        <li>Média = mediana = moda</li>
+        <li>Aproximadamente 68% dos valores ficam a até 1 desvio padrão da média</li>
+        <li>Aproximadamente 95% ficam a até 2 desvios padrão</li>
+        <li>Aproximadamente 99,7% ficam a até 3 desvios padrão (regra 68–95–99,7)</li>
+    </ul>
+
+    <p>
+        Exemplos de fenômenos que seguem aproximadamente uma distribuição normal incluem alturas de pessoas,
+        notas de provas e erros de medição.
+    </p>
+
+    <p>
+        A Distribuição Normal é fundamental na estatística por sua presença em diversos fenômenos naturais
+        e por ser base de muitos métodos estatísticos.
+    </p>
+
+                  <p>A seguir um vídeo introdutório sobre Distribuição Normal: </p>
+                <a href="https://www.youtube.com/watch?v=nXTDUTuJnlw" target="_blank">
+                    <img src="https://img.youtube.com/vi/nXTDUTuJnlw/maxresdefault.jpg"
+                         alt="Vídeo sobre Binominal"
+                         class="youtube-thumb">
+                </a>
+
+          
+        </section>
+
+
+        <!-- MAIS CONTEÚDO -->
+        <section class="descricao" id="mais-conteudo">
+
+            <h1>MAIS CONTEÚDO</h1>
+
             <h2>Canais</h2>
+
             <ul class="lista-recursos">
-                <li>
+                <li>                    
                     <a href="https://www.youtube.com/@Murakami." target="_blank">Prof. MURAKAMI - MATEMÁTICA RAPIDOLA</a>
                 </li>
-                <li>
-                    <a href="https://www.youtube.com/@OmatematicoGrings" target="_blank">omatematico.com</a>
-                </li>   
-                <li>
-                    <a href="https://www.youtube.com/@equacionamatematica" target="_blank">Equaciona com Paulo Pereira</a>
+                   <li>                    
+                    <a href="https://www.youtube.com/@professoragiseleramos" target="_blank">Professora Gisele Ramos - Matemática</a>
                 </li>
+                 <li>                    
+                    <a href="https://www.youtube.com/@sandrocuriodicasdemat" target="_blank">Dicasdemat Sandro Curió</a>
+                </li>
+                  <li>                    
+                    <a href="https://www.youtube.com/@professorferretto" target="_blank">Professor Ferretto | ENEM e Vestibulares</a>
+                </li>
+                
+                
             </ul>
 
-            <!-- Sites -->
             <h2>Sites Educacionais</h2>
             <ul class="lista-recursos">
                 <li>
-                    <a href="http://www.mpmatos.com.br/page_8.html" target="_blank">MP Matos - O que é Cálculo ?</a>
+                    <a href="https://www.ime.usp.br/~salles/fatec/estatistica/aula8.pdf" target="_blank">Instituto de Matemática, Estatística e Ciência da Computação - Distribuição Normal - Estatística</a>
                 </li>
                 <li>
-                    <a href="https://www.todamateria.com.br/limite-de-uma-funcao-o-que-e-e-aprenda-a-calcular-com-exercicios/" target="_blank">Toda Matéria - Limite de uma função: o que é e aprenda a calcular (com exercícios)</a>
+                    <a href="https://www.inf.ufsc.br/~andre.zibetti/probabilidade/poisson.html" target="_blank">INE/UFSC - Distribuição de Poisson</a>
                 </li>
                 <li>
-                    <a href="https://brasilescola.uol.com.br/matematica/area-sob-uma-curva.htm" target="_blank">Brasil Escola - Área sob uma curva</a>
+                    <a href="https://brasilescola.uol.com.br/matematica/probabilidade.htm" target="_blank">Brasil Escola - Probabilidade: o que é, como calcular, exercícios</a>
                 </li>
                 <li>
-                    <a href="https://www.todamateria.com.br/funcao/" target="_blank">Toda Matéria - Função</a>
+                    <a href="https://www.todamateria.com.br/matematica/estatistica/" target="_blank">Toda Matéria - Estatística</a>
                 </li>
                 <li>
                     <a href="https://mat-loch.blogspot.com/" target="_blank">Math-Loch</a>
                 </li>
+                 <li>
+                    <a href="https://mat-loch.blogspot.com/" target="_blank">Math-Loch</a>
+                </li>
             </ul>
 
-            <!-- Livros -->
             <h2>Livros Recomendados</h2>
+
             <ul class="lista-recursos livros">
-                <li>STEWART, James – Cálculo, Volume 1</li>
-                <li>GUIDORIZZI, Hamilton – Um Curso de Cálculo</li>
-                <li>LEITHOLD, Louis – O Cálculo com Geometria Analítica</li>
-                <li>CONDORI, Luciano - Cálculo Diferencial e Integral: Limites, Derivadas e Integrais</li>
+                <li>TRIOLA. M. F. - Introdução à Estatística.</li>
+                <li>BUSSAB, W.O.; MORETTIN,.P. - Estatística Básica. 5. ed.</li>
+                <li>CONDORI, Luciano - Probabilidade e Estatística:
+                    Probabilidade, Variáveis Aleatórias, Amostragem.</li>
+                <li>SPIEGEL, Murray R.; SCHILLER, John; SRINIVASAN, R. Alu - Probabilidade e Estatística.</li>
             </ul>
+
         </section>
 
+    </section>
 
-        </section> <!-- Fim Conteúdo -->
+    <!-- RODAPÉ -->
+    <footer class="rodape">
 
-        <!-- Rodapé -->
-        <footer class="rodape">
-            <div class="rodape-conteudo">
-                <h2>Cálculo</h2>
-                <p>
-                    Um blog educacional dedicado ao estudo de Cálculo, 
-                    explorando limites, derivadas, integrais e suas aplicações.
-                </p>
-                <nav class="rodape-links">
-                    <a href="#">Início</a>
-                    <a href="#">Tópicos</a>
-                    <a href="#">Contato</a>
-                </nav>
-            </div>
-            <div class="rodape-copy">
-                <p>© 2025 Calculus — Todos os direitos reservados</p>
-            </div>
-        </footer>
+        <div class="rodape-conteudo">
 
-    </main>
+            <h2>Estatística</h2>
+
+            <p>
+                Um blog educacional dedicado ao estudo da Estatística.
+            </p>
+
+            <nav class="rodape-links">
+                <a href="#">Início</a>
+                <a href="#">Tópicos</a>
+                <a href="#">Contato</a>
+            </nav>
+
+        </div>
+
+        <div class="rodape-copy">
+            <p>© 2025 Estatística — Todos os direitos reservados</p>
+        </div>
+
+    </footer>
+
+</main>
+
 <button id="btn-topicos" aria-label="Voltar aos tópicos">
     ☰ Tópicos
 </button>
-    <script src="script.js"></script>
+
+<script src="script.js"></script>
+
 </body>
-</html>
+</html> 

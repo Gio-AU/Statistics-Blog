@@ -7,14 +7,14 @@
 
 /* BODY */
 body {
-    background-color: white;
+    background-color: rgb(28, 63, 58);
     font-family: "Verdana", sans-serif;
 }
 
 /* HEADER */
 header {
     width: 100%;
-    background-color: #15009c;
+    background-color: rgb(28, 63, 58);
     padding: 20px 0;
     text-align: center;
 }
@@ -22,13 +22,13 @@ header {
 header h1 {
     font-family: "Cormorant Garamond", serif;
     font-size: 48px;
-    color: white;
+    color: rgb(175, 172, 1);
     letter-spacing: 2px;
 }
 
 /* ===== BOAS-VINDAS ===== */
 .boas-vindas {
-    background-color: #f5f5f5;
+    background-color: #ffffff;
     padding: 25px 30px;
     border-radius: 20px;
     max-width: 600px;
@@ -41,11 +41,36 @@ header h1 {
     font-family: "Cormorant Garamond", serif;
     font-size: 30px;
     margin-bottom: 10px;
-    color: #15009c;
+    color: #000000;
 }
 
 /* Texto */
 .boas-vindas p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* ===== VIDEO-AULA ===== */
+.video-aula {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin-left: 30px;
+    color: #333;
+}
+
+/* Título */
+.video-aula h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+/* Texto */
+.video-aula p {
     font-size: 16px;
     line-height: 1.6;
     margin-bottom: 10px;
@@ -92,7 +117,7 @@ header h1 {
 
 /* MOSTRA OS TÓPICOS AO PASSAR O MOUSE */
 .topicos:hover #listaTopicos {
-    max-height: 500px; /* altura suficiente para todos os itens */
+    max-height: 1000px; /* altura suficiente para todos os itens */
     opacity: 1;
     margin-top: 10px;
 }
@@ -130,6 +155,24 @@ html {
 /* ===== CONTEÚDO ABAIXO ===== */
 .conteudo {
     padding: 20px 40px 40px 40px;
+}
+
+.galeria {
+    display: flex;
+    gap: 20px;              /* espaço entre as imagens */
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.galeria figure {
+    text-align: center;
+    width: 150px;           /* controla o tamanho do bloco */
+}
+
+.imagem-conteudo {
+    width: 100%;            /* imagem ocupa o figure */
+    height: auto;           /* mantém proporção */
+    border-radius: 8px;     /* opcional */
 }
 
 /* CAIXAS DE TEXTO */
@@ -212,8 +255,8 @@ figcaption {
 }
 /* ===== RODAPÉ ===== */
 .rodape {
-    background-color: #15009c;
-    color: white;
+    background-color: #909204;
+    color: rgb(0, 0, 0);
     margin-top: 60px;
     font-family: "Verdana", sans-serif;
 }
@@ -257,7 +300,7 @@ figcaption {
 }
 
 .rodape-copy {
-    background-color: #0f0075;
+    background-color: #575801;
     padding: 15px;
     text-align: center;
     font-size: 14px;
