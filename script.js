@@ -16,3 +16,4 @@ window.addEventListener("scroll", () => {
 btnTopicos.addEventListener("click", () => {
     secaoTopicos.scrollIntoView({ behavior: "smooth" });
 });
+
